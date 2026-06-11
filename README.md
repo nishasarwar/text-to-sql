@@ -1,5 +1,7 @@
 # Text-to-SQL Engine
 
+[![Demo Video](assets/thumbnail.png)](https://youtu.be/4s1RwMC6vxQ)
+
 Convert natural language questions into SQL queries using RAG and an LLM — no SQL knowledge required.
 
 Ask *"Who are the top 5 customers by revenue?"* and get back the query, the results, and a chart.
