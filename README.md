@@ -1,6 +1,6 @@
 # Text-to-SQL Engine
 
-[![Demo Video](assets/thumbnail.png)](https://youtu.be/4s1RwMC6vxQ)
+![Demo](assets/sql-to-text-demo.gif)
 
 Convert natural language questions into SQL queries using RAG and an LLM — no SQL knowledge required.
 
