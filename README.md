@@ -182,4 +182,4 @@ Free tier, fast inference (~200 tokens/sec), strong SQL generation from Llama 3.
 ## Author
 
 Nisha Sarwar · MS Data Science, Indiana University Bloomington (Fulbright Scholar)  
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/nisha-sarwar/) · [GitHub](https://github.com/nishasarwar)
